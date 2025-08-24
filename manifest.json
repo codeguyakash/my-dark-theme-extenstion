@@ -1,0 +1,40 @@
+{
+    "manifest_version": 2,
+    "name": "My Dark Theme",
+    "description": "A sleek dark theme for Chrome",
+    "version": "1.0",
+    "theme": {
+        "colors": {
+            "frame": [
+                18,
+                18,
+                18
+            ],
+            "toolbar": [
+                18,
+                18,
+                18
+            ],
+            "ntp_background": [
+                18,
+                18,
+                18
+            ],
+            "tab_text": [
+                255,
+                255,
+                255
+            ],
+            "tab_background_text": [
+                128,
+                128,
+                128
+            ],
+            "tab_background": [
+                18,
+                18,
+                18
+            ]
+        }
+    }
+}
